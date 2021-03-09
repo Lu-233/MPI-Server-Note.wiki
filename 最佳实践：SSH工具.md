@@ -51,7 +51,11 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 我还购买了FinalShell的高级版，高级版需要登录使用，然而登录慢还总掉……
 
 
-# XShell
+# XShell + XFTP
 
-经典强大的SSH工具
+对家庭和教育免费，申请地址：https://www.netsarang.com/zh/free-for-home-school/
+
+经典强大的工具（虽然有过后门事件）
+
+![xshell-tabbed-interface](https://www.netsarang.com/wp-content/uploads/2020/10/xshell-tabbed-interface-en-1.gif)
 
