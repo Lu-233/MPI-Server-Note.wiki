@@ -1,28 +1,30 @@
-Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
+Aha和Eureka需要远程访问使用，需要选择SSH工具辅助访问，选择SFTP工具辅助文件传输。
 
-因此，需要选择SSH工具访问服务器。
+推荐一些好用的软件组合：
 
-目前使用过的，值的安利的有：
-
-- Windows Terminal
+- Windows Terminal + RaiDrive
 - FinalShell
-- XShell
+- XShell + XFTP
 
 # Windows Terminal + RaiDrive
 
-巨硬作品，信仰保证。
+## Windows Terminal 简介
 
-官方文档： https://docs.microsoft.com/zh-cn/windows/terminal
+Terminal 是巨硬作品，信仰保证。 官方文档： https://docs.microsoft.com/zh-cn/windows/terminal
 
 主要功能包括多个选项卡、窗格、Unicode 和 UTF-8 字符支持、GPU 加速文本呈现引擎，你还可用它来创建你自己的主题并自定义文本、颜色、背景和快捷方式。
 
-可以搭配 [RaiDrive](https://www.raidrive.com/)使用，它能将SFTP映射为本地硬盘。我认为这种组合比后续的推荐好用。
+## RaiDrive
+
+[RaiDrive](https://www.raidrive.com) 能将SFTP映射为本地硬盘。
 
 此外，RaiDrive有教育版，可以用EDU邮箱注册。教育版比免费版增加了：Multi-user File Lock 和 Fast Copy, Move, Delete
 
-## Terminal 的安装和SSH配置
+## 安装和配置
 
-推荐通读一遍后再开始配置
+在按照教程操作时，推荐先读一遍再动手。
+
+### Windows Terminal 的安装和配置
 
 安装：进入windows应用商店搜索“Windows Terminal”即可
 
@@ -35,7 +37,7 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 		"guid": "{cd7e881f-feb8-469b-9d94-d12346578901}",
 		"hidden": false,
 		"name": "Aha",
-		"commandline": "ssh -i C:/path/your_ssh_key username@aha.ipm.edu.mo"
+		"commandline": "ssh -i C:/path/your_ssh_key username@aha.ipm.edu.mo",
 		"icon": "C:/path/ubuntu_logo.png"
 	}
 ```
@@ -48,6 +50,22 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 - icon 图标，用于显示，可以删除或替换成你需要的图标
 
 其他的配置选项请参考文档：https://docs.microsoft.com/zh-cn/windows/terminal/customize-settings/profile-general
+
+### RaiDrive的安装和配置
+
+官方网站：https://www.raidrive.com
+
+用EDU邮箱可以申请教育版功能。地址：https://www.raidrive.com/plans/education
+
+可以按下图进行配置。
+
+![RaiDrive Add SFTP](https://raw.githubusercontent.com/Lu-MPI/MPI-Server-Note/main/imgs/RaiDrive_SSH_demo.png)
+
+在其第5步，也可以将路径映射为指定目录，如/home/username/shared (将username替换为你的用户名)，更方便的访问指定目录。
+
+也可以配置多份，将多个SFTP映射到多个硬盘，便于访问多个目录。
+
+至此，可以方便的利用windows提供的用户界面操作服务器上的文件了。
 
 
 # FinalShell
