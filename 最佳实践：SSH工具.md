@@ -8,7 +8,7 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 - FinalShell
 - XShell
 
-# Windows Terminal (本人使用中)
+# Windows Terminal + RaiDrive
 
 巨硬作品，信仰保证。
 
@@ -16,8 +16,15 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 
 主要功能包括多个选项卡、窗格、Unicode 和 UTF-8 字符支持、GPU 加速文本呈现引擎，你还可用它来创建你自己的主题并自定义文本、颜色、背景和快捷方式。
 
+可以搭配 [RaiDrive](https://www.raidrive.com/)使用，它能将SFTP映射为本地硬盘。我认为这种组合比后续的推荐好用。
+
+此外，RaiDrive有教育版，可以用EDU邮箱注册。教育版比免费版增加了：Multi-user File Lock 和 Fast Copy, Move, Delete
+
+
 ![terminal demo image](https://docs.microsoft.com/zh-cn/windows/terminal/images/overview.png)
 
+
+![raidrive demo](https://www.raidrive.com/images/screenshot/en_storage_personal.png)
 
 # FinalShell
 
@@ -40,15 +47,13 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 
 如果购买高级版或专业版，有更高级的特性，参见官方文档。
 
-## 我为什么使用和弃用FinalShell
+## 我选用和弃用FinalShell的原因
 
 首先这不意味着它不好用，FinalShell仍然是一个很好的选择。
 
 选择它是因为功能丰富，除了SSH还能当SFTP工具和性能监控工具。
 
-弃用是因为熟悉linux和工具后，它的缺点逐渐暴露。比如性能不足（启动慢、响应慢），功能不够深入（多而不精）。
-
-我还购买了FinalShell的高级版，高级版需要登录使用，然而登录慢还总掉……
+弃用是因为熟悉linux和工具后，它的缺点逐渐暴露。比如性能不足（启动慢、响应慢），功能不够深入（多而不精），高级版总掉登录。
 
 
 # XShell + XFTP
