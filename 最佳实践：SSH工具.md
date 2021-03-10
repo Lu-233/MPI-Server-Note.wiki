@@ -20,11 +20,35 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 
 此外，RaiDrive有教育版，可以用EDU邮箱注册。教育版比免费版增加了：Multi-user File Lock 和 Fast Copy, Move, Delete
 
+## Terminal 的安装和SSH配置
 
-![terminal demo image](https://docs.microsoft.com/zh-cn/windows/terminal/images/overview.png)
+推荐通读一遍后再开始配置
 
+安装：进入windows应用商店搜索“Windows Terminal”即可
 
-![raidrive demo](https://www.raidrive.com/images/screenshot/en_storage_personal.png)
+配置：打开Terminal，打开设置（标签页下三角>设置; 快捷键Ctrl+逗号）。
+
+设置是一个json文件，在约32行，“list”处，向其添加一组配置：
+
+``` json
+	{
+		"guid": "{cd7e881f-feb8-469b-9d94-d12346578901}",
+		"hidden": false,
+		"name": "Aha",
+		"commandline": "ssh -i C:/path/your_ssh_key username@aha.ipm.edu.mo"
+		"icon": "C:/path/ubuntu_logo.png"
+	}
+```
+请注意：
+
+- guid 是生成的，可以使用[online-guid-generator](https://www.guidgenerator.com/online-guid-generator.aspx),直接点击按钮“Generate some GUIDs!”，就可以在Results中获取一个guid
+- hidden 是否隐藏（可以将不需要显示的配置设置为true）
+- name 配置名称，用于显示
+- commandline ssh命令，需要将其中的“C:/path/your_ssh_key”替换为你的ssh key路径，将username替换为你的用户名
+- icon 图标，用于显示，可以删除或替换成你需要的图标
+
+其他的配置选项请参考文档：https://docs.microsoft.com/zh-cn/windows/terminal/customize-settings/profile-general
+
 
 # FinalShell
 
@@ -43,8 +67,6 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 - 命令自动提示，智能匹配，快捷命令面板
 - 多平台支持
 
-![FinalShell Demo image](https://www.hostbuf.com/upload/image/20210110/1610264529229005910.jpg)
-
 如果购买高级版或专业版，有更高级的特性，参见官方文档。
 
 ## 我选用和弃用FinalShell的原因
@@ -55,6 +77,7 @@ Aha和Eureka的系统是Ubuntu，SSH是访问类Unix系统最流行的方式。
 
 弃用是因为熟悉linux和工具后，它的缺点逐渐暴露。比如性能不足（启动慢、响应慢），功能不够深入（多而不精），高级版总掉登录。
 
+![FinalShell Demo image](https://www.hostbuf.com/upload/image/20210110/1610264529229005910.jpg)
 
 # XShell + XFTP
 
