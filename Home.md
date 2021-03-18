@@ -1,3 +1,5 @@
+# Lu 的笔记
+
 ## 注意：
 
 这里是第三方笔记，请以官方文档为准。[官方文档在这里](https://github.com/gqqnbig/mpi-servers/wiki)。
