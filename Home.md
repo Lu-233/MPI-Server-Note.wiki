@@ -1,5 +1,7 @@
 # Lu 的笔记
 
+![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.Home)
+
 ## 注意：
 
 这里是第三方笔记，请以官方文档为准。[官方文档在这里](https://github.com/gqqnbig/mpi-servers/wiki)。
@@ -19,5 +21,3 @@
 - 使用多块GPU加速计算：基于Pytorch
 - ...
 
-
-![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.Home)
