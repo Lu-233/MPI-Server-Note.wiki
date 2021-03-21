@@ -10,6 +10,8 @@
 
 [映射本地硬盘](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
 
+[机器学习环境配置](https://github.com/Lu-MPI/MPI-Server-Note/wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+
 ## 更新计划
 
 √ 访问服务器的最佳实践 【已完成】
