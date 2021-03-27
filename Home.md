@@ -2,15 +2,19 @@
 
 **注意**：这里是第三方笔记，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
 
-想参与创作？请联系Lu。
 
-## 目录
+# 目录
 
-1. [远程连接工具](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
-2. [映射本地硬盘](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
-3. [[配置环境 doing...|配置环境]]
+1. [[远程连接工具|SSH SFTP访问服务器：最佳实践]]
+2. [[将服务器目录映射为本地硬盘|SSH-SFTP访问服务器：最佳实践#raidrive的安装和配置]]
+3. [[配置Python环境|配置环境]]
+4. [[机器学习环境的相关背景和解释|配置环境#相关背景和解释]]
 
-## 更新计划
+
+## 工具推荐
+4. [[截图神器 ShareX| Sharex]]
+
+# 更新计划
 
 主要包含针对MPI CAT Server的：
 1. 服务器使用笔记
