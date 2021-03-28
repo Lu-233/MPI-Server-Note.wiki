@@ -1,10 +1,6 @@
 ![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.Home)
 
-## 主要内容
-
-- 从零开始用服务器。
-- 又好又快的跑代码。
-- 科研神器。
+**主要内容**： 从零开始用服务器、怎么又好又快的跑代码、有哪些科研神器。
 
 # 目录
 
