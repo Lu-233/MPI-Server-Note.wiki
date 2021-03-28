@@ -4,7 +4,7 @@
 
 # 目录
 
-**注意**：这里是第三方笔记，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
+**注意**：这里是第三方笔记，更新相比官方文档有延迟，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
 
 ## 准备
 
