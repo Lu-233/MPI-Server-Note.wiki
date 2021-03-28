@@ -1,39 +1,35 @@
 ![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.Home)
 
-**注意**：这里是第三方笔记，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
+## 主要内容
 
+- 从零开始用服务器。
+- 又好又快的跑代码。
+- 科研神器。
 
 # 目录
 
-## 使用Slurm
+**注意**：这里是第三方笔记，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
 
-1. [[GPU服务器使用指南|Slurm 简明指南]]
+## 准备
 
+1. [[怎么连服务器|SSH SFTP访问服务器：最佳实践]]
+2. [[怎么传文件|SSH-SFTP访问服务器：最佳实践#raidrive的安装和配置]]
+3. [[怎么配环境|配置环境]]
 
-## 准备工作
+## 运行程序
 
-1. [[远程访问服务器|SSH SFTP访问服务器：最佳实践]]
-2. [[RaiDrive： 像本地硬盘一样操作服务器文件|SSH-SFTP访问服务器：最佳实践#raidrive的安装和配置]]
-3. [[配置环境：Pytorch|配置环境]]
-4. [[配置环境：相关背景和解释|配置环境#相关背景和解释]]
+1. [[怎么跑代码？|Slurm 简明指南]]
 
-
-## 工具推荐
+## 神器工具推荐
 
 1. [[截图神器 ShareX|工具推荐#截图工具-sharex]]
 
-# 更新计划
 
-主要包含针对MPI CAT Server的：
-1. 服务器使用笔记
-2. 实验技巧和踩坑经历
-3. 相关工具
+# 更新计划
 
 计划的内容：
 
 **一、Slurm**
- - 背景介绍
- - 指令 sinfo，srun，sbatch，squeue
  - 最佳实践
 
 **二、使用技巧**
@@ -42,7 +38,7 @@
  - 自定义 alias
  - 单机多GPU最佳实践
   
-**三、更详细的工具教程**
+**三、更详细的工具**
  - 远程访问工具
  - 文件传输工具
   
