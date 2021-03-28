@@ -1,14 +1,18 @@
-侧栏
+## 目录
 
-1. Item1
+[官方wiki](https://github.com/gqqnbig/mpi-servers/wiki)
 
-    1.1 [测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
+## 准备
 
-    1.2 [测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
-    - [测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
-      - [测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
+1. [[怎么连服务器|SSH SFTP访问服务器：最佳实践]]
+2. [[怎么传文件|SSH-SFTP访问服务器：最佳实践#raidrive的安装和配置]]
+3. [[怎么配环境|配置环境]]
 
+## 运行程序
 
-[测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
+1. [[怎么跑代码？|怎么运行程序]]
 
-[测试链接](https://github.com/Lu-MPI/MPI-Server-Note/wiki/SSH-SFTP%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%EF%BC%9A%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5#raidrive%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)
+## 神器工具推荐
+
+1. [[截图神器 ShareX|工具推荐#截图工具-sharex]]
+
