@@ -1,7 +1,7 @@
 
 关于如何让创建虚拟环境的部分请参考[[怎么配置环境(Pytorch)|配置环境(Pytorch)]]
 
-**建议**：创建不同的虚拟环境装开源软件库(如Pytorch、tensorflow等)
+**建议**：创建不同的虚拟环境装不同的深度学习库(如Pytorch、tensorflow等)
 
 ## 1. 安装Tensorflow-gpu
 
