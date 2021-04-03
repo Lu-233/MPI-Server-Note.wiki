@@ -37,9 +37,13 @@
  - 备份文件
  - 虚拟机、沙盒
 
+# Contributor 
+
+- [@Lu](https://github.com/Lu-MPI)
+- [@Lisa](https://github.com/Lisa-MPI)
+
 # Special thanks 
 
-- [@Lisa](https://github.com/Lisa-MPI)
 - [@wulamao](https://github.com/wulamao)
 - [@QQ喵](https://github.com/gqqnbig)
  
