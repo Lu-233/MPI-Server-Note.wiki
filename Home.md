@@ -1,18 +1,17 @@
 ![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.Home)
+**内容**：连服务器、跑代码、用工具。
 
-**主要内容**： 从零开始用服务器、怎么又好又快的跑代码、有哪些科研神器。
+**注意**：这里是第三方Wiki，如遇冲突请以 [官方文档](https://github.com/gqqnbig/mpi-servers/wiki) 为准。
 
 # 目录
 
-**注意**：这里是第三方笔记，更新相比官方文档有延迟，请以 >>>[官方文档](https://github.com/gqqnbig/mpi-servers/wiki)<<< 为准。
-
 ## 准备
 
-1. [[怎么连服务器|怎么连服务器]]
-2. [[怎么传文件|怎么连服务器#上传下载文件]]
-3. [[怎么配环境(Pytorch)|配置环境(Pytorch)]]
-4. [[怎么配环境(tensorflow-gpu)|配置环境(tensorflow-gpu)]]
-5. [[怎么配环境(相关背景和解释相关背景和解释)|配置环境(相关背景和解释)]]
+1. [[连服务器|怎么连服务器]]
+2. [[传文件|怎么连服务器#上传下载文件]]
+3. [[配环境(Pytorch)|配置环境(Pytorch)]]
+4. [[配环境(Tensorflow)|配置环境(tensorflow-gpu)]]
+5. [[配环境(说明和解释)|配置环境(相关背景和解释)]]
 
 ## 运行程序
 
@@ -40,8 +39,9 @@
 
 # Special thanks 
 
-[@QQ喵](https://github.com/gqqnbig)
-[@wulamao](https://github.com/wulamao)
+- [@Lisa](https://github.com/Lisa-MPI)
+- [@wulamao](https://github.com/wulamao)
+- [@QQ喵](https://github.com/gqqnbig)
  
   
   
