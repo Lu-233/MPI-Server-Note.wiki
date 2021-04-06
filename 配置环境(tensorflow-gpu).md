@@ -1,4 +1,4 @@
-![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.配置环境(tensorflow gpu))
+![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.配置环境(tensorflowgpu))
 
 创建虚拟环境请参考[[怎么配置环境(Pytorch)|配置环境(Pytorch)]]
 
