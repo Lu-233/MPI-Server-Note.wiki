@@ -1,5 +1,6 @@
+![visitors](https://visitor-badge.glitch.me/badge?page_id=Lu-MPI.MPI-Server-Note.配置环境(tensorflow gpu))
 
-关于如何让创建虚拟环境的部分请参考[[怎么配置环境(Pytorch)|配置环境(Pytorch)]]
+创建虚拟环境请参考[[怎么配置环境(Pytorch)|配置环境(Pytorch)]]
 
 **建议**：创建不同的虚拟环境装不同的深度学习库(如Pytorch、tensorflow等)
 
@@ -21,7 +22,7 @@
 
 (2)申请GPU
 
-申请GPU命令：`srun --pty --gres=gpu:1 bash -i` (申请1个GPU)
+进入带有1个GPU的命令行：`srun --pty --gres=gpu:1 bash -i` (申请1个GPU)
 
 (3)测试tensorflow-gpu是否安装成功
 
