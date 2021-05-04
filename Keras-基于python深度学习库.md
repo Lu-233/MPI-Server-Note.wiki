@@ -67,7 +67,6 @@ print("Test accuracy:", score[1])
 ```python
 from tensorflow.keras.datasets import boston_housing  # 导入数据集
 from sklearn.preprocessing import StandardScaler  # 数据标准化
-from sklearn.metrics import mean_squared_error, r2_score  # 平均绝对误差,用于评估预测结果和真实数据集的接近程度的程度，值越小说明拟合效果越好
 from tensorflow.keras.models import Sequential  # 加载顺序模型
 from tensorflow.keras.layers import Dense  # 加载神经网络
 import matplotlib.pyplot as plt  # 加载画图工具
