@@ -22,7 +22,7 @@
 ## 神器工具推荐
 
 1. [[截图神器 ShareX|工具推荐#截图工具-sharex]]
-2. [[Keras: 基于python深度学习库|Keras: 基于python深度学习库]]
+2. [[Keras: 基于python深度学习库|Keras-基于python深度学习库]]
 
 # 更新计划
 
