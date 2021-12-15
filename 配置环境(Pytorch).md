@@ -4,6 +4,8 @@
 
 跟随本教程，可以配置一个新的Pytorch机器学习环境。
 
+如果下文的命令出现了非预期的结果，请联系我或管理员获得进一步的帮助。
+
 ### 1. 登录到Aha服务器
 
 如图：![image](https://user-images.githubusercontent.com/79034835/111958017-b44f1880-8b27-11eb-81ad-c85fdbebe850.png)
@@ -39,19 +41,21 @@ name@tatooine意味着你正在使用tatooine服务器
 
 ### 5. 安装Pytorch
 
-输入命令：`conda install pytorch torchvision torchaudio cudatoolkit -c conda-forge  -c pytorch`
+输入命令：`conda install pytorch torchvision torchaudio cudatoolkit -c conda-forge -c pytorch`
 
-（如果不想使用conda-forge，可以使用`conda install pytorch torchvision torchaudio cudatoolkit -c pytorch`，但cudatoolkit版本会低一些）
+这个命令意味着从 conda-forge 安装包，请访问 [conda-forge.org](conda-forge.org) 确认你了解她是什么。
 
-稍作等待，在提示Proceed ([y]/n)? 时，请检查安装计划是否符合预期。如Python的版本，PyTorch是否是支持CUDA的版本等。
+如果不想使用conda-forge，可以使用`conda install pytorch torchvision torchaudio cudatoolkit -c pytorch`，但cudatoolkit版本可能会低一些
+
+稍作等待，在提示Proceed ([y]/n)? 时，请检查安装计划是否符合预期。如Python版本，PyTorch的版本是否支持CUDA等。
 
 确认无误后，输入 `y` 确认安装。
 
-如果安装计划有问题，如Python的版本过高/低，可以手动设置Python版本，如`conda install python=3.8 pytorch ...`。
+如果安装计划有问题，如Python的版本过高/低，可以手动设置版本号，如`conda install python=3.8 pytorch ...`。
 
-安装本身很快，但下载很慢，可能要20分钟。
+安装很快，但下载慢。服务器支持多用户共享conda cache，如果你安装的包有本地缓存，程序会自动跳过其下载过程。
 
-目前正在qiqi测试共享conda cache, 如果你安装的某些包有本地缓存，程序会自动跳过其下载过程。
+安装可能需要几分钟到二十分钟。
 
 如图：![image](https://user-images.githubusercontent.com/79034835/111963750-d4cea100-8b2e-11eb-8dea-e1f270aa2547.png)
 
@@ -63,11 +67,19 @@ name@tatooine意味着你正在使用tatooine服务器
 
 如图：![image](https://user-images.githubusercontent.com/79034835/111961197-b6b37180-8b2b-11eb-9aa8-85d5655bee9a.png)
 
-**注意：需要将命令中的wanglu替换为您的用户名**
+**警告：下一行操作将会尝试使用一个GPU**
 
-**警告：下一行操作将会尝试申请使用一个GPU**
+输入命令：`srun --pty --gres=gpu:1 bash -i`
 
-输入命令：`srun --pty --gres=gpu:1 /home/wanglu/shared/.conda/envs/cola/bin/python`
+这一命令会要求slurm给你使用一个GPU，并在对应节点进入bash。
+
+可以输入 `hostname` 检查你进入的节点。
+
+输入命令：`nvidia-smi`
+
+可以查看申请的GPU的状态。
+
+输入命令：`python`
 
 进入python交互式模式，可以直接输入Python代码，回车立即执行
 
@@ -75,27 +87,31 @@ name@tatooine意味着你正在使用tatooine服务器
 
 输入Python代码：`import torch`
 
-稍等代码运行完毕，继续输入：`torch.cuda.device_count()`
+稍等代码运行完毕，继续输入：`torch.cuda.device_count()` 来查看Pytorch检测到的CUDA设备数量（即GPU）。
 
 如图：![image](https://user-images.githubusercontent.com/79034835/111964653-ce8cf480-8b2f-11eb-8486-031f7a971484.png)
 
-如果程序如图运行并输出1，说明已经成功安装了Pytorch环境，并成功使用了GPU。
+如果程序如图运行并输出1，说明已经成功安装了Pytorch环境，并成功使用了1个GPU。
 
-退出python，请输入: `exit()`
+退出python，请输入: `exit()` 或 快捷键 `Ctrl + D`。
 
-### 7. 安装更多包
+### 7. 安装更多Python Package
 
 如果一切顺利，您目前已经拥有了一个装有Pytorch的机器学习环境。
 
-通常，我们还需要安装更多的包，以下步骤不是必须的，但可以额外安装包。
+通常，我们还需要安装更多的包，以下步骤不是必须的，但可以安装额外的包。
 
-首先，进入Eureka，输入命令：`srun --pty --nodelist=eureka bash -i`
+首先，进入Tatooine的交互Bash，输入命令：`srun --pty --nodelist=tatooine bash -i`
+
+指定Tatooine是因为她有高速互联网连接。
 
 激活环境`cola`，输入命令：`conda activate cola`
 
 安装包`matplotlib`, 输入命令：`conda install matplotlib`
 
-会遇到提示Proceed ([y]/n)?，输入回车或y确认继续执行。
+或者从conda-forge频道安装 `matplotlib`, 输入命令：`conda install matplotlib -c conda-forge`
+
+会遇到提示Proceed ([y]/n)?，在确认安装计划符合预期后，输入回车或y确认继续执行。
 
 如图：![image](https://user-images.githubusercontent.com/79034835/111965817-2415d100-8b31-11eb-8366-056fc2fb4074.png)
 
