@@ -39,11 +39,15 @@ name@tatooine意味着你正在使用tatooine服务器
 
 ### 5. 安装Pytorch
 
-输入命令：`conda install pytorch torchvision torchaudio cudatoolkit -c pytorch -c conda-forge`
+输入命令：`conda install pytorch torchvision torchaudio cudatoolkit -c conda-forge  -c pytorch`
 
 （如果不想使用conda-forge，可以使用`conda install pytorch torchvision torchaudio cudatoolkit -c pytorch`，但cudatoolkit版本会低一些）
 
-稍作等待，在提示Proceed ([y]/n)? 时，输入 `y` 确认安装。
+稍作等待，在提示Proceed ([y]/n)? 时，请检查安装计划是否符合预期。如Python的版本，PyTorch是否是支持CUDA的版本等。
+
+确认无误后，输入 `y` 确认安装。
+
+如果安装计划有问题，如Python的版本过高/低，可以手动设置Python版本，如`conda install python=3.8 pytorch ...`。
 
 安装本身很快，但下载很慢，可能要20分钟。
 
