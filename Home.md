@@ -3,40 +3,27 @@
 
 **注意**：这里是第三方Wiki，如遇冲突请以 [官方文档](https://github.com/gqqnbig/mpi-servers/wiki) 为准。
 
+新版本的文档请访问： https://lu.readthedocs.io/
+
 # 目录
 
 ## 准备
 
-1. [[连服务器|怎么连服务器]]
-2. [[传文件|怎么连服务器#上传下载文件]]
-3. [[配环境(Pytorch)|配置环境(Pytorch)]]
-4. [[配环境(Tensorflow)|配置环境(tensorflow-gpu)]]
-5. [[配环境(说明和解释)|配置环境(相关背景和解释)]]
+1. [连服务器](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note1ConnectServer.html)
+2. [传文件](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note1ConnectServer.html#id8)
+3. [配环境(Pytorch)](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note2CondaPyTorch.html)
+4. [配环境(Tensorflow)](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note3CondaTensorFlow.html)
+5. [配环境(说明和解释)](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note2CondaPyTorch.html#id5)
 
 ## 运行程序
 
-1. [[怎么跑代码？|怎么运行程序]]
-
-2. [[服务器使用技巧|使用技巧]]
+1. [怎么跑代码？](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note4RunCode.html)
+2. [使用技巧: Bash alias](https://lu.readthedocs.io/zh_CN/latest/mpi_server/Note5BashAliases.html)
 
 ## 神器工具推荐
 
 1. [[截图神器 ShareX|工具推荐#截图工具-sharex]]
 2. [[Keras: 基于python深度学习库|Keras-基于python深度学习库]]
-
-# 更新计划
-
-计划的内容：
-
-**二、使用技巧**
- - keras
- - pytorch
- - 自定义 alias
- - 单机多GPU最佳实践
-  
-**四、预览特性**
- - 备份文件
- - 虚拟机、沙盒
 
 # Contributor 
 
